@@ -1,6 +1,6 @@
 """
 纯推理脚本 —— 不依赖 datasets/pandas，只加载已训练的模型做预测
-运行：python inference_only.py
+运行：python inference_only_chnsenticorp.py
 """
 import os
 import torch
